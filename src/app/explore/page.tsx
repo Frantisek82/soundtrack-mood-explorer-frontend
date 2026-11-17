@@ -123,6 +123,10 @@ export default function ExplorePage() {
       </section>
 
       {/* Results */}
+      <p role="status" className="text-sm text-gray-400">
+        {filteredSoundtracks.length}{" "}
+        {filteredSoundtracks.length === 1 ? "soundtrack" : "soundtracks"} found
+      </p>
       {filteredSoundtracks.length === 0 ? (
         <EmptyState
           icon={MagnifyingGlassIcon}
