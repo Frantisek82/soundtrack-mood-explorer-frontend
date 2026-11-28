@@ -37,7 +37,7 @@ export default function SoundtrackCard({ soundtrack, href }: Props) {
 
       {/* Meta */}
       <p className="text-sm text-gray-400 mb-3">
-        {soundtrack.movie} · {soundtrack.composer}
+        {[soundtrack.movie, soundtrack.composer].filter((value) => value?.trim()).join(" · ")}
       </p>
 
       {/* Mood tags */}

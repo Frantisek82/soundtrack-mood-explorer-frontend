@@ -34,6 +34,14 @@ export default function ExplorePage() {
     loadSoundtracks();
   }, []);
 
+  const availableMoods = Array.from(
+    new Set(
+      soundtracks.flatMap((soundtrack) =>
+        (soundtrack.moods ?? []).map((mood) => mood.toLowerCase()),
+      ),
+    ),
+  );
+
   // Filter by search + mood
   const filteredSoundtracks = soundtracks.filter((soundtrack) => {
     const matchesMood =
@@ -119,7 +127,11 @@ export default function ExplorePage() {
           <h2 className="text-lg font-medium text-gray-400">Filter by Mood</h2>
         </div>
 
-        <MoodSelector selectedMood={selectedMood} onChange={setSelectedMood} />
+        <MoodSelector
+          availableMoods={availableMoods}
+          selectedMood={selectedMood}
+          onChange={setSelectedMood}
+        />
       </section>
 
       {/* Results */}

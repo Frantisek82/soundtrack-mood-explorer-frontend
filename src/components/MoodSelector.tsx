@@ -1,6 +1,7 @@
 "use client";
 
 type Props = {
+  availableMoods: string[];
   selectedMood: string | null;
   onChange: (mood: string | null) => void;
 };
@@ -8,6 +9,7 @@ type Props = {
 const moods = ["Epic", "Calm", "Dark", "Emotional", "Hopeful", "Romantic"];
 
 export default function MoodSelector({
+  availableMoods,
   selectedMood,
   onChange,
 }: Props) {
@@ -30,7 +32,7 @@ export default function MoodSelector({
       </button>
 
       {/* Mood buttons */}
-      {moods.map((mood) => (
+      {moods.filter((mood) => availableMoods.includes(mood.toLowerCase())).map((mood) => (
         <button
           key={mood}
           type="button"
