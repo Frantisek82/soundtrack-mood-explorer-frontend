@@ -83,20 +83,15 @@ export default function RegisterPage() {
   }
 
   return (
-    <main className="min-h-screen flex items-center justify-center px-6">
+    <main className="flex flex-1 items-center justify-center px-6">
       <form
         onSubmit={handleSubmit}
         className="bg-zinc-900 p-8 rounded-xl w-full max-w-md"
       >
-        <h1 className="text-2xl font-bold mb-6 text-center">
-          Create account
-        </h1>
+        <h1 className="text-2xl font-bold mb-6 text-center">Create account</h1>
 
         {error && (
-          <p
-            role="alert"
-            className="mb-4 text-sm text-red-400 text-center"
-          >
+          <p role="alert" className="mb-4 text-sm text-red-400 text-center">
             {error}
           </p>
         )}
@@ -108,9 +103,7 @@ export default function RegisterPage() {
             placeholder={label}
             required
             value={form[key]}
-            onChange={(e) =>
-              setForm({ ...form, [key]: e.target.value })
-            }
+            onChange={(e) => setForm({ ...form, [key]: e.target.value })}
             className="
               w-full mb-4 px-4 py-3 rounded-lg
               bg-black border border-zinc-700
@@ -120,11 +113,7 @@ export default function RegisterPage() {
           />
         ))}
 
-        <Button
-          type="submit"
-          className="w-full"
-          loading={loading}
-        >
+        <Button type="submit" className="w-full" loading={loading}>
           Register
         </Button>
 
