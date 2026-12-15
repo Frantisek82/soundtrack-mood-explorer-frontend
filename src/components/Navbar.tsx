@@ -74,7 +74,7 @@ Close mobile menu with Escape
   }
 
   return (
-    <nav className="border-b border-zinc-800 bg-black">
+    <nav className="border-b border-zinc-800 bg-black pt-[env(safe-area-inset-top)]">
       <div className="max-w-7xl mx-auto px-4 py-4">
         {/* Top Bar */}
         <div className="flex items-center justify-between">

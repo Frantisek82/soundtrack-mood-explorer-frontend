@@ -172,7 +172,7 @@ export default function PlaylistsPage() {
 
   if (loading) {
     return (
-      <main className="flex min-h-[60vh] items-center justify-center">
+      <main className="flex flex-1 items-center justify-center">
         <Spinner label="Loading playlists" />
       </main>
     );
