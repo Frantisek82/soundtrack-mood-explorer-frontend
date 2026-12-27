@@ -31,13 +31,15 @@ export default function SoundtrackCard({ soundtrack, href }: Props) {
   "
     >
       {/* Title */}
-      <h3 className="text-lg text-white font-semibold mb-1">
+      <h3 className="text-lg text-white font-semibold mb-1 break-words">
         {soundtrack.title}
       </h3>
 
       {/* Meta */}
-      <p className="text-sm text-gray-400 mb-3">
-        {[soundtrack.movie, soundtrack.composer].filter((value) => value?.trim()).join(" · ")}
+      <p className="text-sm text-gray-400 mb-3 break-words">
+        {[soundtrack.movie, soundtrack.composer]
+          .filter((value) => value?.trim())
+          .join(" · ")}
       </p>
 
       {/* Mood tags */}

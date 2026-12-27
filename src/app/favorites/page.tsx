@@ -216,7 +216,7 @@ export default function FavoritesPage() {
               </div>
 
               {soundtrack.spotifyTrackId && (
-                <div className="mt-4 border-t border-zinc-800 pt-4">
+                <div className="-mx-4 mt-4 border-t border-zinc-800 pt-4">
                   <SpotifyPreview
                     trackId={soundtrack.spotifyTrackId}
                     title={soundtrack.title}
