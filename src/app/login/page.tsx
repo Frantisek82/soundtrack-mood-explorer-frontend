@@ -53,20 +53,15 @@ export default function LoginPage() {
   }
 
   return (
-    <main className="min-h-screen flex items-center justify-center px-6">
+    <main className="flex flex-1 items-center justify-center px-6">
       <form
         onSubmit={handleSubmit}
         className="bg-zinc-900 p-8 rounded-xl w-full max-w-md"
       >
-        <h1 className="text-2xl font-bold mb-6 text-center">
-          Login
-        </h1>
+        <h1 className="text-2xl font-bold mb-6 text-center">Login</h1>
 
         {error && (
-          <p
-            role="alert"
-            className="mb-4 text-sm text-red-400 text-center"
-          >
+          <p role="alert" className="mb-4 text-sm text-red-400 text-center">
             {error}
           </p>
         )}
@@ -99,11 +94,7 @@ export default function LoginPage() {
           "
         />
 
-        <Button
-          type="submit"
-          className="w-full"
-          loading={loading}
-        >
+        <Button type="submit" className="w-full" loading={loading}>
           Login
         </Button>
 

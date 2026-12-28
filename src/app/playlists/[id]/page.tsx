@@ -45,7 +45,7 @@ export default function PlaylistPage() {
 
   if (loading) {
     return (
-      <main className="flex min-h-[60vh] items-center justify-center">
+      <main className="flex flex-1 items-center justify-center">
         <Spinner label="Loading playlist" />
       </main>
     );
@@ -195,7 +195,7 @@ export default function PlaylistPage() {
                 )}
 
                 {soundtrack.spotifyTrackId && (
-                  <div className="mt-4 border-t border-zinc-800 pt-4">
+                  <div className="-mx-4 mt-4 border-t border-zinc-800 pt-4">
                     <SpotifyPreview
                       trackId={soundtrack.spotifyTrackId}
                       title={soundtrack.title}

@@ -47,10 +47,10 @@ export default function SpotifyPreview({
     <iframe
       src={`https://open.spotify.com/embed/track/${trackId}`}
       width="100%"
-      height="80"
+      height="152"
       allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
       loading="lazy"
-      className="rounded-lg border-none"
+      className="block w-full rounded-lg border-none"
       title={`Spotify preview for ${title}`}
       onError={() => setHasError(true)}
     />

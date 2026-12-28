@@ -220,7 +220,7 @@ export default function SoundtrackDetailPage() {
   ===================== */
 
   return (
-    <main className="mx-auto max-w-3xl space-y-8 px-4 py-8 sm:p-8">
+    <main className="mx-auto max-w-3xl space-y-8 px-4 py-8 sm:px-8 sm:py-8">
       {/* Unified card */}
       <SoundtrackCard soundtrack={soundtrack} />
 
