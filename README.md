@@ -4,7 +4,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
-![Version](https://img.shields.io/badge/version-v2.1.1-blue)
+![Version](https://img.shields.io/badge/version-v2.1.2-blue)
 [![Frontend CI](https://github.com/Frantisek82/soundtrack-mood-explorer-frontend/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/Frantisek82/soundtrack-mood-explorer-frontend/actions/workflows/frontend-ci.yml)
 
 Frontend application for Soundtrack Mood Explorer, a full-stack portfolio project for discovering and organizing movie soundtracks by mood.
@@ -333,10 +333,23 @@ MongoDB Atlas
 Current version:
 
 ```text
-v2.1.1
+v2.1.2
 ```
 
-Release notes: [v2.1.1 – Maintenance & Hardening](https://github.com/Frantisek82/soundtrack-mood-explorer-frontend/releases/tag/v2.1.1)
+Release notes: [v2.1.2 – iPhone Layout & Navigation Improvements](https://github.com/Frantisek82/soundtrack-mood-explorer-frontend/releases/tag/v2.1.2)
+
+---
+
+## ✨ v2.1.2 Highlights
+
+- 📱 Improved iPhone layouts and responsive navigation
+- 🧭 Improved safe-area handling around Safari browser controls
+- 📐 Verified portrait and landscape layouts on iPhone Safari
+- 🎧 Retained Spotify embedded preview playback on mobile
+- 🎨 Verified light and dark themes
+- ♿ Verified larger text, zoom, keyboard navigation, and form interactions
+- 🧪 Passed ESLint, TypeScript validation, 17 test suites, and 114 tests
+- 🚀 Successfully deployed and verified in production
 
 ---
 
@@ -385,7 +398,7 @@ Future improvements are tracked through GitHub Issues.
 
 Planned enhancements include:
 
-- 🎵 Spotify OAuth integration
+- 🎵 Spotify OAuth integration (currently paused)
 - 🤖 AI-powered soundtrack recommendations
 - 🎛 Advanced filtering
 - 🧪 Expand integration and end-to-end testing
@@ -423,10 +436,13 @@ See the GitHub Issues and Milestones for the latest roadmap, planned features, a
 - Responsive and accessible playlist interface
 - Playlist service, component, and interaction testing
 - Playlist documentation and screenshots
+- iPhone layout and navigation improvements
+- iPhone Safari safe-area handling
+- Mobile responsive layout and navigation validation
 
 ### 🚧 Planned
 
-- Spotify OAuth integration
+- Spotify OAuth integration (currently paused)
 - Improve Safari cross-site cookie compatibility
 - Advanced filtering
 - AI-powered soundtrack recommendations
